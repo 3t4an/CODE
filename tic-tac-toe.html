@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body {
+                text-align: center;
+            }
+            button {
+                width: 25px;
+                height: 25px;
+            }
+            input {
+                width: 25px;
+                height: 25px;
+            }
+        </style>
+        <script>
+            var turn = "X"
+            function add_marker(location) {
+                var cell = document.getElementById(location)
+                cell.textContent = turn;
+                cell.disabled = True
+
+                if (turn == "X") {
+                    turn = "O"
+                } else {
+                    turn = "X"
+                }
+            }
+        </script>
+    </head>
+    <body>
+        <button id="TL" onclick="add_marker('TL')"></button>
+        <button id="TM" onclick="add_marker('TM')"></button>
+        <button id="TR" onclick="add_marker('TR')"></button><br/>
+        <button id="ML" onclick="add_marker('ML')"></button>
+        <button id="MM" onclick="add_marker('MM')"></button>
+        <button id="MR" onclick="add_marker('MR')"></button><br/>
+        <button id="BL" onclick="add_marker('BL')"></button>
+        <button id="BM" onclick="add_marker('BM')"></button>
+        <button id="BR" onclick="add_marker('BR')"></button>
+    </body>
+</html>
